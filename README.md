@@ -28,10 +28,4 @@ Built as a first-semester B.Tech Computer Science and Engineering project at **U
 
 ---
 
-## Project Structure
 
-```text
-c-expense-tracker/
-├── main.c          # Source code for the expense tracker
-├── expenses.dat    # Generated automatically at runtime for saved records
-└── README.md       # Project documentation
